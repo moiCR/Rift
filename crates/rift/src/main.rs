@@ -8,7 +8,8 @@ pub mod pages;
 include_pages!();
 
 fn main() {
-    let app = gpui_kit::application().use_pages();
+    let app = gpui_kit::application()
+        .use_pages();
 
     app.run_with(move |cx: &mut App|{
         gpui_kit::init(cx);
@@ -36,8 +37,7 @@ fn main() {
             Err(err) => {
                 eprintln!("{err}");
                 cx.quit();
-            }
-            
+            }   
         }
     });
 }
