@@ -1,0 +1,20 @@
+[package]
+name = "rift-engine"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "rift_engine"
+path = "src/engine.rs"
+
+[dependencies]
+rift-core.workspace = true
+rift-storage.workspace = true
+rift-runners.workspace = true
+rift-runtime.workspace = true
+rift-sources.workspace = true
+chrono.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+uuid.workspace = true

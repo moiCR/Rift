@@ -1,0 +1,14 @@
+[package]
+name = "rift-cli"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "rift_cli"
+path = "src/main.rs"
+
+[dependencies]
+rift-core.workspace = true
+rift-engine.workspace = true
+anyhow.workspace = true
+tokio.workspace = true

@@ -1,0 +1,17 @@
+[package]
+name = "rift-runners"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "rift_runners"
+path = "src/runners.rs"
+
+[dependencies]
+rift-core.workspace = true
+goblin.workspace = true
+nix.workspace = true
+shell-words.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+which.workspace = true

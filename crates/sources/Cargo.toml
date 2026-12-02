@@ -1,0 +1,18 @@
+[package]
+name = "rift-sources"
+version.workspace = true
+edition.workspace = true
+
+[lib]
+name = "rift_sources"
+path = "src/sources.rs"
+
+[dependencies]
+rift-core.workspace = true
+keyvalues-serde.workspace = true
+notify.workspace = true
+serde.workspace = true
+steamlocate.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+walkdir.workspace = true

@@ -1,6 +1,62 @@
-[package]
-name = "Rift"
+[workspace]
+resolver = "3"
+members = [
+    "crates/core",
+    "crates/storage",
+    "crates/runners",
+    "crates/runtime",
+    "crates/sources",
+    "crates/engine",
+    "crates/cli",
+    "crates/rift",
+]
+default-members = [
+    "crates/core",
+    "crates/storage",
+    "crates/runners",
+    "crates/runtime",
+    "crates/sources",
+    "crates/engine",
+    "crates/cli",
+]
+
+[workspace.package]
 version = "0.1.0"
 edition = "2024"
 
-[dependencies]
+[workspace.dependencies]
+# Internal workspace crates
+rift-core = { path = "crates/core" }
+rift-storage = { path = "crates/storage" }
+rift-runners = { path = "crates/runners" }
+rift-runtime = { path = "crates/runtime" }
+rift-sources = { path = "crates/sources" }
+rift-engine = { path = "crates/engine" }
+
+# External dependencies
+anyhow = "1.0.105"
+chrono = { version = "0.4.45", features = ["serde"] }
+dirs = "7.0.0"
+flate2 = "1.1.11"
+futures-util = "0.3.34"
+goblin = { version = "0.10.7", default-features = false, features = ["std", "elf32", "elf64", "pe32", "pe64", "endian_fd"] }
+gpui-kit = "0.12.0"
+gpui-pre = "0.3.15"
+keyvalues-serde = "0.2.4"
+nix = { version = "0.32.0", features = ["process", "signal", "fs", "user"] }
+notify = { version = "9.0.0", features = ["tokio"] }
+reqwest = { version = "0.13.5", features = ["json", "stream"] }
+rusqlite = { version = "0.43.0", features = ["bundled", "chrono", "uuid", "serde_json"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+shell-words = "1.1.1"
+steamlocate = "2.1.1"
+tar = "0.4.46"
+thiserror = "2.0.21"
+tokio = { version = "1.54.1", features = ["full"] }
+tokio-util = { version = "0.7.20", features = ["io", "rt"] }
+uuid = { version = "1.29.3", features = ["v4", "v7", "serde"] }
+walkdir = "2.5.1"
+which = "8.0.6"
+xz2 = "0.1.7"
+zip = "9.9.0"
