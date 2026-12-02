@@ -1,3 +1,4 @@
+use gpui::{rgb};
 use gpui_pages::prelude::*;
 
 pub struct HomePage;
@@ -12,6 +13,8 @@ impl Page for HomePage {
     }
 
     fn render(&mut self, _: &mut Window, _: &mut Context<Self>) -> impl IntoElement {
-        div().child("Rift")
+        div()
+            .text_color(rgb(0xffffff))
+            .child("Rift")
     }
 }
