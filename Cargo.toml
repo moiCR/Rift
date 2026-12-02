@@ -10,15 +10,6 @@ members = [
     "crates/cli",
     "crates/rift",
 ]
-default-members = [
-    "crates/core",
-    "crates/storage",
-    "crates/runners",
-    "crates/runtime",
-    "crates/sources",
-    "crates/engine",
-    "crates/cli",
-]
 
 [workspace.package]
 version = "0.1.0"
@@ -42,6 +33,7 @@ futures-util = "0.3.34"
 goblin = { version = "0.10.7", default-features = false, features = ["std", "elf32", "elf64", "pe32", "pe64", "endian_fd"] }
 gpui-kit = "0.12.0"
 gpui-pre = "0.3.15"
+gpui_platform = { package = "gpui-pre-platform", version = "=0.3.15" }
 keyvalues-serde = "0.2.4"
 nix = { version = "0.32.0", features = ["process", "signal", "fs", "user"] }
 notify = { version = "9.0.0", features = ["tokio"] }

@@ -1,10 +1,10 @@
 [package]
-name = "rift"
+name = "Rift"
 version.workspace = true
 edition.workspace = true
 
 [[bin]]
-name = "rift"
+name = "Rift"
 path = "src/main.rs"
 
 [dependencies]
@@ -13,4 +13,11 @@ rift-engine.workspace = true
 anyhow.workspace = true
 gpui-kit.workspace = true
 gpui-pre.workspace = true
+gpui_platform.workspace = true
 tokio.workspace = true
+
+gpui-pages = { git = "https://github.com/moiCR/gpui-pages" }
+
+
+[build-dependencies]
+gpui-pages = { git = "https://github.com/moiCR/gpui-pages", default-features = false, features = ["codegen"] }

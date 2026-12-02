@@ -3,6 +3,20 @@
 version = 4
 
 [[package]]
+name = "Rift"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "gpui-kit",
+ "gpui-pages",
+ "gpui-pre",
+ "gpui-pre-platform",
+ "rift-core",
+ "rift-engine",
+ "tokio",
+]
+
+[[package]]
 name = "accesskit"
 version = "0.24.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -2701,6 +2715,29 @@ dependencies = [
  "wasm-bindgen",
  "wasm-bindgen-futures",
 ]
+
+[[package]]
+name = "gpui-pages"
+version = "0.1.0"
+source = "git+https://github.com/moiCR/gpui-pages#610afee8e9b40d6365dd3b7a3d7eb60b74144ab8"
+dependencies = [
+ "gpui-pages-codegen",
+ "gpui-pages-macros",
+ "gpui-pre",
+]
+
+[[package]]
+name = "gpui-pages-codegen"
+version = "0.1.0"
+source = "git+https://github.com/moiCR/gpui-pages#610afee8e9b40d6365dd3b7a3d7eb60b74144ab8"
+dependencies = [
+ "syn 2.0.119",
+]
+
+[[package]]
+name = "gpui-pages-macros"
+version = "0.1.0"
+source = "git+https://github.com/moiCR/gpui-pages#610afee8e9b40d6365dd3b7a3d7eb60b74144ab8"
 
 [[package]]
 name = "gpui-pre"
@@ -6094,18 +6131,6 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "47b34b781b31e5d73e9fbc8689c70551fd1ade9a19e3e28cfec8580a79290cc4"
 dependencies = [
  "bytemuck",
-]
-
-[[package]]
-name = "rift"
-version = "0.1.0"
-dependencies = [
- "anyhow",
- "gpui-kit",
- "gpui-pre",
- "rift-core",
- "rift-engine",
- "tokio",
 ]
 
 [[package]]
